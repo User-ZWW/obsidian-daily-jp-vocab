@@ -1,6 +1,6 @@
-{
+﻿{
   "name": "daily-jp-vocab-generator",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Obsidian plugin to generate daily Japanese vocabulary notes.",
   "main": "main.js",
   "scripts": {
@@ -19,3 +19,4 @@
     "typescript": "^5.4.3"
   }
 }
+
