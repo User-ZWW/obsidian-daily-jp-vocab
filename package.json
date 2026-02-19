@@ -1,0 +1,21 @@
+{
+  "name": "daily-jp-vocab-generator",
+  "version": "0.1.0",
+  "description": "Obsidian plugin to generate daily Japanese vocabulary notes.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "lint": "eslint . --ext .ts"
+  },
+  "devDependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "@types/node": "^20.11.30",
+    "@typescript-eslint/eslint-plugin": "^7.3.1",
+    "@typescript-eslint/parser": "^7.3.1",
+    "esbuild": "^0.20.2",
+    "eslint": "^8.57.0",
+    "obsidian": "^1.5.12",
+    "typescript": "^5.4.3"
+  }
+}

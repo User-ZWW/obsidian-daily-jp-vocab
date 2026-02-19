@@ -1,0 +1,10 @@
+{
+  "id": "daily-jp-vocab-generator",
+  "name": "Daily JP Vocab Generator",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Generate daily Japanese vocabulary notes by JLPT level, domain, and count using a DeepSeek-compatible API.",
+  "author": "Your Name",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
